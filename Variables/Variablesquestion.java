@@ -727,3 +727,10 @@ public class Main {
 
 
 
+int marks1 = 80;
+int marks2 = 75;
+int marks3 = 90;
+int marks4 = 85;
+int marks5 = 70;
+
+
