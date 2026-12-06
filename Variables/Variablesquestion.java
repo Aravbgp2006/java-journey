@@ -824,3 +824,27 @@ public class Main {
         add();
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+public class Main {
+
+    static void hello() {
+        System.out.println("Hello");
+        hello();
+    }
+
+    public static void main(String[] args) {
+        hello();
+    }
+}
