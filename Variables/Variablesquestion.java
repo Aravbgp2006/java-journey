@@ -846,5 +846,57 @@ public class Main {
 
     public static void main(String[] args) {
         hello();
+
+
+
+
+
+
+
+    class BankAccount {
+
+    String holderName;
+    double balance;
+
+    BankAccount(String name, double amount) {
+
+        holderName = name;
+        balance = amount;
+    }
+
+    void deposit(double amount) {
+
+        balance = balance + amount;
+    }
+
+    void withdraw(double amount) {
+
+        if (amount > 0 && amount <= balance) {
+            balance = balance - amount;
+        } else {
+            System.out.println("Invalid withdrawal");
+        }
+    }
+
+    void display() {
+
+        System.out.println("Name: " + holderName);
+        System.out.println("Balance: " + balance);
+    }
+}
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        BankAccount account =
+            new BankAccount("Arav", 5000);
+
+        account.deposit(2000);
+        account.withdraw(1000);
+
+        account.display();
+    }
+}
     }
 }
