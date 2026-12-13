@@ -66,3 +66,56 @@ public class Main {
         d.bark();
     }
 }
+
+
+
+
+
+
+class Payment {
+
+    void pay() {
+        System.out.println("Processing payment");
+    }
+}
+
+class Upi extends Payment {
+
+    @Override
+    void pay() {
+        System.out.println("Payment through UPI");
+    }
+}
+
+class Card extends Payment {
+
+    @Override
+    void pay() {
+        System.out.println("Payment through Card");
+    }
+}
+
+class Cash extends Payment {
+
+    @Override
+    void pay() {
+        System.out.println("Payment through Cash");
+    }
+}
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Payment p;
+
+        p = new Upi();
+        p.pay();
+
+        p = new Card();
+        p.pay();
+
+        p = new Cash();
+        p.pay();
+    }
+}
