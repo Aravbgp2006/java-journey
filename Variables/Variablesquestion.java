@@ -960,3 +960,36 @@ public class Main {
         System.out.println(add(2.5, 3.5));
     }
 }
+
+
+
+
+
+
+
+
+class Student {
+
+    String name;
+    static String college = "RTU";
+
+    Student(String n) {
+        name = n;
+    }
+
+    void display() {
+        System.out.println(name + " " + college);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Student s1 = new Student("Rahul");
+        Student s2 = new Student("Aman");
+
+        s1.display();
+        s2.display();
+    }
+}
+
