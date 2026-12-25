@@ -239,3 +239,22 @@ public class Student {
         System.out.println("Hello Student");
     }
 }
+
+
+
+
+
+
+
+
+public class Main {
+    public static void main(String[] args) {
+
+        int a = 100;
+
+        Integer b = 100;
+
+        System.out.println(a);
+        System.out.println(b);
+    }
+}
